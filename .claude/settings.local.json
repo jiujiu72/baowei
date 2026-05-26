@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from settings import *; from database import *; from player import *; from enemy import *; from tower import *; from level import *; from endless_mode import *; print\\('All modules import successfully'\\)\")",
+      "Bash(pip install *)",
+      "Bash(python -c ' *)",
+      "Bash(rm -f game_data.db)"
+    ]
+  }
+}
